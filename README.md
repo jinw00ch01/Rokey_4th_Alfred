@@ -483,7 +483,7 @@ rosbridge 연결이 끊기면 클라이언트가 간격을 늘려 가며 다시 
 
 <table>
   <tr>
-    <td width="50%" align="center"><img src="docs/assets/monitor-fire-alarm.gif" alt="관제 화면에 화재 경보가 뜨고 3D 지도에 위치가 표시되는 화면 녹화"><br><sub>화재 이벤트가 들어온 관제 화면. 상단에 경보가 뜨고 3D 지도에 위치가 찍힌다.</sub></td>
+    <td width="50%" align="center"><img src="docs/assets/monitor-lost-item-alarm.gif" alt="관제 화면에 분실물 경보가 뜨고 3D 지도에 위치가 표시되는 화면 녹화"><br><sub>분실물(휴대폰) 이벤트가 들어온 관제 화면. 상단에 경보가 뜨고 3D 지도에 위치가 찍힌다.</sub></td>
     <td width="50%" align="center"><img src="docs/assets/patrol-dashboard.gif" alt="순찰하는 로봇과 같은 시점의 관제 화면"><br><sub>순찰 중인 로봇과 같은 시점의 관제 화면.</sub></td>
   </tr>
 </table>

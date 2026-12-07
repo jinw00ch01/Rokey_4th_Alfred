@@ -16,6 +16,10 @@ ROKEY 7기 지능1 프로젝트 · 2026-06-07 ~ 2026-06-12 · 팀 프로젝트 (
 
 **바로 가기** · [인터페이스 정의서](docs/인터페이스_정의서_v2_1.md) · [키오스크 UI](src/alfred_interaction/README.md) · [키오스크 실행 가이드](src/alfred_interaction/RUN.md) · [관제 서버](src/alfred_monitor_server/README.md) · [비전 구조](src/alfred_vision/ARCHITECTURE.md) · [시스템 설계도 (draw.io)](docs/alfred_system_design.drawio) · [발표 자료 그림](docs/assets/presentation/)
 
+https://github.com/user-attachments/assets/b988af48-3752-41f4-8be4-e3be68de9d6f
+
+<p align="center"><sub>시연 영상. 일반인 층 이동 에스코트, 시각장애인 에스코트, 순찰 중 화재, 환자, 분실물 대응, 장애물 회피와 CCTV 위치 추정을 담았다. 팀원 이름 자막은 가렸다.</sub></p>
+
 ---
 
 ## 목차
